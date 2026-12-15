@@ -1,0 +1,77 @@
+# ELNIVO WWW — Roadmap
+
+## V0.1 — Pierwsza publiczna wersja
+
+Status: opublikowana.
+
+- [x] Statyczny landing page.
+- [x] Repozytorium GitHub.
+- [x] Hosting GitHub Pages.
+- [x] Domena elnivo.pl.
+- [x] Dostępność HTTPS.
+- [ ] Końcowa walidacja wymuszania HTTPS.
+- [ ] Potwierdzenie weryfikacji własności domeny.
+
+## V0.2 — Fundament dalszego rozwoju
+
+Status: w realizacji.
+
+- [ ] WWW-002: Dokumentacja projektowa.
+- [ ] WWW-003: Audyt wizualny i UX.
+- [ ] Architektura informacji.
+- [ ] Ustalenie kierunku identyfikacji wizualnej.
+- [ ] Poprawa dostępności nawigacji.
+- [ ] Podstawowa walidacja techniczna.
+- [ ] Weryfikacja SEO i Open Graph.
+
+## V0.3 — Profesjonalny serwis marki
+
+Status: planowana.
+
+- [ ] Rozbudowa strony głównej.
+- [ ] Rozwój identyfikacji wizualnej.
+- [ ] Prezentacja obszarów usług.
+- [ ] Komunikacja wartości biznesowej.
+- [ ] Prezentacja procesu współpracy.
+- [ ] Optymalizacja UX i responsywności.
+
+## V0.4 — Demonstracja kompetencji
+
+Status: planowana.
+
+- [ ] Przykładowe scenariusze automatyzacji.
+- [ ] Demonstratory rozwiązań AI.
+- [ ] Wizualizacje procesów biznesowych.
+- [ ] Materiały edukacyjne.
+- [ ] Prezentacja rzeczywistych możliwości.
+
+## V0.5 — Gotowość marketingowa
+
+Status: planowana.
+
+- [ ] Strategia SEO.
+- [ ] Rozbudowa treści.
+- [ ] Dedykowane strony usług, jeśli uzasadnione.
+- [ ] Projekt ścieżki konwersji.
+- [ ] Ocena potrzeby analityki internetowej.
+
+## V1.0 — Uruchomienie komercyjne
+
+Status: planowana.
+
+- [ ] Zatwierdzona oferta.
+- [ ] Aktywny kanał kontaktowy.
+- [ ] Proces obsługi zapytań.
+- [ ] Wymagane informacje prawne.
+- [ ] Walidacja gotowości produkcyjnej.
+
+## Zasady aktualizacji
+
+Roadmapa podlega zmianom wraz z rozwojem
+projektu i potrzebami biznesowymi.
+
+Numeracja jest organizacyjna i nie oznacza
+automatycznie wydań ani tagów Git.
+
+Nowe zadania wymagają uzasadnienia i akceptacji
+zakresu przez właściciela projektu.
