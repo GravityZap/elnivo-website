@@ -9,18 +9,20 @@ Status: opublikowana.
 - [x] Hosting GitHub Pages.
 - [x] Domena elnivo.pl.
 - [x] Dostępność HTTPS.
-- [ ] Końcowa walidacja wymuszania HTTPS.
+- [x] Końcowa walidacja wymuszania HTTPS.
 - [ ] Potwierdzenie weryfikacji własności domeny.
 
 ## V0.2 — Fundament dalszego rozwoju
 
 Status: w realizacji.
 
-- [ ] WWW-002: Dokumentacja projektowa.
-- [ ] WWW-003: Audyt wizualny i UX.
+- [x] WWW-002: Dokumentacja projektowa.
+- [x] WWW-003: Audyt wizualny desktop i mobile.
 - [ ] Architektura informacji.
-- [ ] Ustalenie kierunku identyfikacji wizualnej.
-- [ ] Poprawa dostępności nawigacji.
+- [x] Ustalenie kierunku identyfikacji wizualnej.
+- [x] WWW-004A: Czytelność, responsywność
+  i dostępność nawigacji — implementacja i testy lokalne.
+- [ ] WWW-004A: Integracja i walidacja publikacji.
 - [ ] Podstawowa walidacja techniczna.
 - [ ] Weryfikacja SEO i Open Graph.
 

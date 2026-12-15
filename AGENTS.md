@@ -51,10 +51,16 @@ już dostępnych bez zgody właściciela.
 
 Gałąź main jest gałęzią produkcyjną.
 
-Każde zadanie implementacyjne rozpoczynaj
-na nowej gałęzi utworzonej z aktualnego main.
+Projekt jest obecnie rozwijany jednoosobowo.
 
-Stosuj prefiksy:
+Proste zmiany niskiego ryzyka można realizować
+bezpośrednio na aktualnym main.
+
+Osobne gałęzie i Pull Request stosuj, gdy
+uzasadnia to ryzyko, złożoność, eksperymentalny
+charakter zmian lub potrzeba izolacji.
+
+Dla osobnych gałęzi stosuj prefiksy:
 - feature/
 - fix/
 - docs/
@@ -64,7 +70,11 @@ Stosuj prefiksy:
 Integracja zmian następuje po niezależnym review
 i jawnej autoryzacji właściciela.
 
-Preferowanym mechanizmem integracji jest Pull Request.
+Push do main uruchamia publikację GitHub Pages.
+Autoryzacja integracji musi uwzględniać publikację.
+
+Do obsługi GitHub preferuj gh CLI,
+jeżeli jest dostępne i uzasadnione operacyjnie.
 
 Po integracji uporządkuj lokalne repozytorium
 w ramach autoryzowanego zakresu.

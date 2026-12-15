@@ -22,8 +22,8 @@ Faza: rozwój przedkomercyjny.
 
 Pierwsza wersja serwisu została opublikowana.
 
-Aktualna wersja robocza roadmapy: V0.1.
-Następna iteracja: V0.2.
+Opublikowana wersja funkcjonalna: V0.1.
+Rozwijana iteracja: V0.2.
 
 Numeracja roadmapy nie oznacza istniejących
 tagów ani wydań Git.
@@ -72,37 +72,61 @@ Audyt z 2026-12-15 potwierdził:
 - dostępność strony przez HTTPS;
 - przekierowanie www do domeny głównej.
 
-Właściciel zgłosił włączenie wymuszania HTTPS.
-Końcowa walidacja pozostaje do wykonania.
+Wymuszanie HTTPS zostało zweryfikowane.
+Wszystkie cztery warianty adresu prowadzą do
+https://elnivo.pl/ z poprawną walidacją TLS.
+
+WWW-002 zakończono przez merge PR #1.
+Merge commit: 53f1dfc.
+Właściciel potwierdził zakończenie publikacji.
+
+WWW-003: zakończono ocenę wizualną widoków
+mobilnych i desktopowych.
 
 Weryfikacja własności domeny na poziomie
 konta GitHub nie została jeszcze potwierdzona.
 
 ## 6. Znane ograniczenia
 
-- Brak awaryjnej nawigacji mobilnej bez JavaScript.
+- Pełny audyt dostępności pozostaje otwarty.
+  Wcześniejsze review wskazało przypadek utraty fokusu
+  przy zmianie breakpointu; brak niezależnego retestu.
 - Brak automatycznej walidacji.
-- Ograniczona czytelność arkusza CSS.
 - Metadane Open Graph wymagają weryfikacji.
-- Brak niezależnych testów responsywności.
+- Brak testów responsywności w innych silnikach
+  niż Chromium.
 - Brak aktywnego kanału kontaktowego.
 
 ## 7. Aktualne zadanie
 
-WWW-002:
-Przygotowanie fundamentów dalszego rozwoju.
+WWW-004A:
+Czytelność, dostępność i fundament UX.
+
+Status na etapie przygotowania integracji:
+implementacja i FIX01 zakończone, review wykonane,
+właściciel potwierdził sześć kontroli lokalnych.
+Integracja wymaga jawnej autoryzacji,
+a publikacja osobnej weryfikacji.
+
+Zakres:
+- poprawa typografii i kontrastu;
+- responsywność i odstępy;
+- progressive enhancement nawigacji;
+- obsługa klawiatury;
+- aktualizacja strategii Git.
 
 ## 8. Następne zadanie
 
-WWW-003:
-Audyt wizualny, UX i architektura informacji.
+Po walidacji WWW-004A:
 
-Zakres:
-- ocena istniejącej strony;
-- identyfikacja problemów użyteczności;
-- analiza komunikacji wartości;
-- projekt kierunku wizualnego;
-- propozycja struktury docelowego serwisu.
+WWW-004B:
+Komunikacja biznesowa i przykłady zastosowań.
+
+Kolejne planowane obszary:
+- WWW-004C: prezentacja rozwijanych rozwiązań;
+- WWW-004D: wiarygodność marki.
+
+Zakres kolejnych zmian wymaga akceptacji.
 
 ## 9. Standard pracy
 
