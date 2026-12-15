@@ -22,7 +22,10 @@ Status: w realizacji.
 - [x] Ustalenie kierunku identyfikacji wizualnej.
 - [x] WWW-004A: Czytelność, responsywność
   i dostępność nawigacji — implementacja i testy lokalne.
-- [ ] WWW-004A: Integracja i walidacja publikacji.
+- [x] WWW-004A: Integracja i walidacja publikacji (e4eeabf).
+- [x] WWW-004B: Komunikacja biznesowa i przykłady zastosowań
+  — implementacja, review i akceptacja lokalna.
+- [ ] WWW-004B: Integracja i walidacja publikacji.
 - [ ] Podstawowa walidacja techniczna.
 - [ ] Weryfikacja SEO i Open Graph.
 

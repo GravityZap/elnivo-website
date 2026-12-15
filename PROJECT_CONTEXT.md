@@ -83,6 +83,12 @@ Właściciel potwierdził zakończenie publikacji.
 WWW-003: zakończono ocenę wizualną widoków
 mobilnych i desktopowych.
 
+WWW-004A zakończono 2026-12-15.
+Commit: e4eeabf23a0bdc79a77371c748e1547647e52d99.
+GitHub Pages: built; HTML, CSS i JavaScript
+zgodne bajtowo z commitem (SHA-256).
+Właściciel potwierdził testy lokalne.
+
 Weryfikacja własności domeny na poziomie
 konta GitHub nie została jeszcze potwierdzona.
 
@@ -99,32 +105,28 @@ konta GitHub nie została jeszcze potwierdzona.
 
 ## 7. Aktualne zadanie
 
-WWW-004A:
-Czytelność, dostępność i fundament UX.
-
-Status na etapie przygotowania integracji:
-implementacja i FIX01 zakończone, review wykonane,
-właściciel potwierdził sześć kontroli lokalnych.
-Integracja wymaga jawnej autoryzacji,
-a publikacja osobnej weryfikacji.
-
-Zakres:
-- poprawa typografii i kontrastu;
-- responsywność i odstępy;
-- progressive enhancement nawigacji;
-- obsługa klawiatury;
-- aktualizacja strategii Git.
-
-## 8. Następne zadanie
-
-Po walidacji WWW-004A:
-
 WWW-004B:
 Komunikacja biznesowa i przykłady zastosowań.
 
-Kolejne planowane obszary:
-- WWW-004C: prezentacja rozwijanych rozwiązań;
-- WWW-004D: wiarygodność marki.
+Status: implementacja lokalna i review statyczne zakończone.
+Właściciel potwierdził sześć kontroli lokalnych.
+Integracja wymaga jawnej autoryzacji;
+publikacja i walidacja produkcyjna pozostają otwarte.
+
+Zakres:
+- komunikowanie wartości i problemów klientów;
+- przykłady automatyzacji komunikacji, dokumentów i integracji;
+- planowany model współpracy i opcjonalne utrzymanie;
+- hierarchia informacji i nawigacja;
+- zachowanie przedkomercyjnego statusu marki.
+
+## 8. Następne zadanie
+
+Po walidacji WWW-004B:
+
+WWW-004C: prezentacja rozwijanych rozwiązań
+na podstawie rzeczywistego stanu Business Inbox.
+WWW-004D: wiarygodność marki.
 
 Zakres kolejnych zmian wymaga akceptacji.
 

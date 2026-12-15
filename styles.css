@@ -1299,3 +1299,101 @@ h1 span,.problems h2 span,.approach h2 span {
     padding: 60px 0;
   }
 }
+
+/* WWW-004B: business communication and examples */
+.hero-actions {
+  flex-wrap: wrap;
+}
+
+.hero-actions .button {
+  max-width: 100%;
+}
+
+.hero-actions .button span {
+  flex-shrink: 0;
+}
+
+.line-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.example-list,
+.principles-list {
+  list-style: none;
+  padding: 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.example-list {
+  margin: auto 0 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.principles-list {
+  margin: 20px 0 0;
+}
+
+.example-list li,
+.principles-list li {
+  position: relative;
+  padding-left: 22px;
+  margin-bottom: 8px;
+  overflow-wrap: anywhere;
+}
+
+.example-list li:last-child,
+.principles-list li:last-child {
+  margin-bottom: 0;
+}
+
+.example-list li::before,
+.principles-list li::before {
+  content: "";
+  position: absolute;
+  top: 0.4em;
+  left: 2px;
+  width: 6px;
+  height: 10px;
+  border-right: 2px solid var(--green);
+  border-bottom: 2px solid var(--green);
+  transform: rotate(45deg);
+}
+
+.principles-list li {
+  color: var(--ink);
+  font-weight: 550;
+}
+
+.examples-note {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 18px 0 0;
+}
+
+/* The two light sections remain visually distinct. */
+#proces {
+  background: var(--paper);
+}
+
+#podejscie {
+  background: #eef1ed;
+}
+
+/* Allow headings and grid content to shrink at narrow viewports. */
+.service-card,
+.process-grid > li,
+.hero-copy,
+.approach-copy {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 901px) and (max-width: 1100px) {
+  .main-nav {
+    gap: 18px;
+  }
+}
