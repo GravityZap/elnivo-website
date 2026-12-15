@@ -10,7 +10,8 @@ Status: opublikowana.
 - [x] Domena elnivo.pl.
 - [x] Dostępność HTTPS.
 - [x] Końcowa walidacja wymuszania HTTPS.
-- [ ] Potwierdzenie weryfikacji własności domeny.
+- [ ] Weryfikacja domeny w GitHub Pages — zabezpieczenie przed
+  domain takeover (TXT dodany, weryfikacja niepotwierdzona).
 
 ## V0.2 — Fundament dalszego rozwoju
 
@@ -32,10 +33,14 @@ Status: w realizacji.
   — korekta, review i ponowna akceptacja zmienionej sekcji (6/6).
 - [x] WWW-004C-FIX02: Korekta redakcyjna sekcji „Rozwiązania autorskie”
   — implementacja, review i kontrola lokalna (2/2).
-- [ ] WWW-004C: Integracja i walidacja publikacji.
-- [ ] WWW-004D: Wiarygodność marki.
+- [x] WWW-004C: Integracja i walidacja publikacji (0dc1c18).
+- [x] WWW-004D: Wiarygodność marki — implementacja, review
+  i akceptacja lokalna (6/6).
+- [ ] WWW-004D: Integracja i walidacja publikacji.
 - [ ] Podstawowa walidacja techniczna.
 - [ ] Weryfikacja SEO i Open Graph.
+- [ ] Powiązanie wizerunkowe z portfolio zawodowym po akceptacji
+  jego nowej wersji; aktualizacja LinkedIn jako odrębna inicjatywa.
 
 ## V0.3 — Profesjonalny serwis marki
 

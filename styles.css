@@ -1318,8 +1318,7 @@ h1 span,.problems h2 span,.approach h2 span {
   height: 24px;
 }
 
-.example-list,
-.principles-list {
+.example-list {
   list-style: none;
   padding: 0;
   color: var(--muted);
@@ -1333,25 +1332,18 @@ h1 span,.problems h2 span,.approach h2 span {
   border-top: 1px solid var(--line);
 }
 
-.principles-list {
-  margin: 20px 0 0;
-}
-
-.example-list li,
-.principles-list li {
+.example-list li {
   position: relative;
   padding-left: 22px;
   margin-bottom: 8px;
   overflow-wrap: anywhere;
 }
 
-.example-list li:last-child,
-.principles-list li:last-child {
+.example-list li:last-child {
   margin-bottom: 0;
 }
 
-.example-list li::before,
-.principles-list li::before {
+.example-list li::before {
   content: "";
   position: absolute;
   top: 0.4em;
@@ -1361,11 +1353,6 @@ h1 span,.problems h2 span,.approach h2 span {
   border-right: 2px solid var(--green);
   border-bottom: 2px solid var(--green);
   transform: rotate(45deg);
-}
-
-.principles-list li {
-  color: var(--ink);
-  font-weight: 550;
 }
 
 .examples-note {
@@ -1625,6 +1612,172 @@ h1 span,.problems h2 span,.approach h2 span {
 
 @media (max-width: 900px) {
   .product-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* WWW-004D: engineering principles and experience */
+.engineering-principles {
+  margin-top: 48px;
+}
+
+.engineering-principles > h3,
+.experience-value > h3 {
+  font-size: clamp(20px, 2.2vw, 25px);
+  font-weight: 550;
+  line-height: 1.3;
+  letter-spacing: -.025em;
+  margin: 0 0 20px;
+}
+
+.engineering-grid,
+.experience-value-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 16px;
+}
+
+.engineering-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.engineering-grid > li,
+.founder-card,
+.experience-value-list > li {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.engineering-grid > li {
+  padding: 24px;
+}
+
+.credibility-icon {
+  width: 24px;
+  height: 24px;
+  color: var(--green);
+  display: block;
+  flex: none;
+}
+
+.engineering-grid h4,
+.experience-value-list h4 {
+  margin: 12px 0 8px;
+  font-size: 17px;
+  line-height: 1.35;
+  font-weight: 650;
+}
+
+.engineering-grid p,
+.experience-value-list p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.experience-section {
+  background: var(--paper);
+}
+
+.experience-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 24px;
+}
+
+.founder-card {
+  padding: clamp(24px, 4vw, 40px);
+}
+
+.founder-card .eyebrow {
+  margin-bottom: 12px;
+}
+
+.founder-card h3 {
+  font-size: clamp(28px, 3.2vw, 38px);
+  line-height: 1.18;
+  font-weight: 550;
+  letter-spacing: -.045em;
+  margin: 0 0 8px;
+}
+
+.founder-role {
+  font-size: 16px;
+  color: var(--muted);
+  font-weight: 600;
+  margin-bottom: 0;
+}
+
+.founder-bio {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+.founder-bio p {
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.75;
+  margin: 0 0 16px;
+}
+
+.founder-bio p:last-child {
+  margin-bottom: 0;
+}
+
+.experience-value {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.experience-value-list > li {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 20px;
+}
+
+.experience-value-list > li > div {
+  min-width: 0;
+}
+
+.experience-icon {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  flex: none;
+  background: var(--mint);
+  border-radius: 8px;
+}
+
+.experience-value-list h4 {
+  margin-top: 0;
+}
+
+@media (max-width: 900px) {
+  .engineering-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .experience-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 680px) {
+  .engineering-principles {
+    margin-top: 32px;
+  }
+
+  .engineering-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 }

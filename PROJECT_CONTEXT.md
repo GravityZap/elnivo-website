@@ -95,8 +95,35 @@ Właściciel potwierdził sześć kontroli lokalnych.
 Walidacja produkcyjna o 10:13:45 CET: GitHub Pages built,
 HTTPS i zgodność bajtowa HTML, CSS i JavaScript z commitem PASS.
 
-Weryfikacja własności domeny na poziomie
-konta GitHub nie została jeszcze potwierdzona.
+WWW-004C zakończono 2026-12-15.
+Rozwiązania autorskie — ELNIVO Business Inbox.
+
+Status: pierwotna implementacja i review zakończone; właściciel
+potwierdził siedem kontroli lokalnych (7/7 PASS) 2026-12-15.
+WWW-004C-FIX01 v2: korekta komunikacji korzyści i docelowego
+modelu (wiadomość, automatyzacja, AI i decyzja człowieka)
+zakończona; niezależne review statyczne PASS.
+Właściciel potwierdził ponowną akceptację zmienionej sekcji
+(6/6 PASS) 2026-12-15.
+WWW-004C-FIX02: korekta redakcyjna nagłówka sekcji
+„Rozwiązania autorskie”, podtytułu i wprowadzenia zakończona;
+niezależne review statyczne PASS. Właściciel potwierdził
+kontrolę lokalną na desktopie i mobile (2/2 PASS) 2026-12-15.
+Commit: 0dc1c18b3059b62b74d951b7e7bc9826d4cb81a7.
+Walidacja produkcyjna o 11:33:55 CET: GitHub Pages built,
+HTTPS i zgodność bajtowa HTML, CSS i JavaScript z commitem PASS.
+Wszystkie akceptacje lokalne: 15/15 PASS.
+
+Opis oparto na wizji produktu i dostępnych raportach rozwoju
+Business Inbox z 2026-12-14. Potwierdzony fundament lokalny;
+integracja poczty i pełny scenariusz zapytania ofertowego
+pozostają w rozwoju. Nie deklarować dostępności komercyjnej.
+Dokumenty kierunkowe nie są dowodem implementacji funkcji.
+
+Weryfikacja domeny w GitHub Pages — zabezpieczenie przed
+przejęciem domeny (domain takeover): zadanie otwarte.
+Według właściciela rekord TXT został dodany w Hostido;
+weryfikacja w GitHub nie została jeszcze potwierdzona.
 
 ## 6. Znane ograniczenia
 
@@ -111,39 +138,33 @@ konta GitHub nie została jeszcze potwierdzona.
 
 ## 7. Aktualne zadanie
 
-WWW-004C:
-Prezentacja rozwijanych rozwiązań — ELNIVO Business Inbox.
+WWW-004D:
+Wiarygodność marki — zasady projektowe i doświadczenie twórcy.
 
-Status: pierwotna implementacja i review zakończone; właściciel
-potwierdził siedem kontroli lokalnych (7/7 PASS) 2026-12-15.
-WWW-004C-FIX01 v2: korekta komunikacji korzyści i docelowego
-modelu (wiadomość, automatyzacja, AI i decyzja człowieka)
-zakończona; niezależne review statyczne PASS.
-Właściciel potwierdził ponowną akceptację zmienionej sekcji
-(6/6 PASS) 2026-12-15.
-WWW-004C-FIX02: korekta redakcyjna nagłówka sekcji
-„Rozwiązania autorskie”, podtytułu i wprowadzenia zakończona;
-niezależne review statyczne PASS. Właściciel potwierdził
-kontrolę lokalną na desktopie i mobile (2/2 PASS) 2026-12-15.
+Status: implementacja lokalna i niezależne review zakończone.
+Właściciel potwierdził sześć kontroli lokalnych (6/6 PASS)
+2026-12-15.
 Integracja wymaga jawnej autoryzacji; publikacja i walidacja
 produkcyjna pozostają otwarte.
 
 Zakres:
-- jedna sekcja produktowa po możliwościach automatyzacji;
-- odnośnik Rozwiązania i docelowy model procesu;
-- zachowanie identyfikacji wizualnej i przedkomercyjnego statusu;
-- brak nowej infrastruktury, zależności i publicznego demo.
+- rozbudowa filozofii ELNIVO o sześć zasad projektowych;
+- przedstawienie twórcy i rzeczywistych kompetencji zawodowych;
+- trzy bloki wartości biznesowej wynikającej z doświadczenia;
+- bez odnośników zewnętrznych, zdjęcia, zmian nawigacji,
+  Business Inbox, statusu marki i infrastruktury.
 
-Opis oparto na wizji produktu i dostępnych raportach rozwoju
-Business Inbox z 2026-12-14. Potwierdzony fundament lokalny;
-integracja poczty i pełny scenariusz zapytania ofertowego
-pozostają w rozwoju. Nie deklarować dostępności komercyjnej.
-Dokumenty kierunkowe nie są dowodem implementacji funkcji.
+ELNIVO pozostaje niezależną marką w fazie przedkomercyjnej.
+Audyt i rozwój portfolio zawodowego oraz aktualizacja profilu
+LinkedIn są odrębnymi inicjatywami. Powiązanie wizerunkowe
+serwisów nastąpi po ich akceptacji; odnośniki wymagają odrębnej
+zgody. W przyszłości dowody biznesowe powinny opierać się na
+zmierzonych wynikach własnych rozwiązań i wdrożeń.
 
 ## 8. Następne zadanie
 
-Po walidacji WWW-004C:
-WWW-004D: wiarygodność marki.
+Po walidacji WWW-004D: podstawowa walidacja techniczna,
+następnie weryfikacja SEO i Open Graph.
 
 Zakres kolejnych zmian wymaga akceptacji.
 
