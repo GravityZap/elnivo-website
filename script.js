@@ -1,60 +1,49 @@
 const header = document.querySelector('.site-header');
-const menuButton = document.querySelector('.menu-toggle');
-const navigation = document.querySelector('#main-nav');
-const menuLabel = menuButton?.querySelector('.sr-only');
+const disclosure = header?.querySelector('.nav-disclosure');
+const menuToggle = disclosure?.querySelector('.menu-toggle');
+const navigation = disclosure?.querySelector('#main-nav');
+const firstNavLink = navigation?.querySelector('a[href]');
 
-if (header && menuButton && navigation && menuLabel) {
-  const mobileViewport = window.matchMedia('(max-width: 900px)');
+if (header && disclosure && menuToggle && navigation && firstNavLink) {
+  const desktopViewport = window.matchMedia('(width > 900px)');
+  const hasDesktopNav = CSS.supports('selector(::details-content)');
 
-  function setMenuOpen(open) {
-    menuButton.setAttribute('aria-expanded', String(open));
-    menuLabel.textContent = open ? 'Zamknij menu' : 'Otwórz menu';
-    navigation.classList.toggle('is-open', open);
+  function isDesktopNav() {
+    return hasDesktopNav && desktopViewport.matches;
   }
 
-  function isMenuOpen() {
-    return menuButton.getAttribute('aria-expanded') === 'true';
-  }
+  function closeMenu() {
+    if (navigation.contains(document.activeElement)) {
+      menuToggle.focus({ preventScroll: true });
+    }
 
-  menuButton.addEventListener('click', () => {
-    setMenuOpen(!isMenuOpen());
-  });
+    disclosure.open = false;
+  }
 
   document.addEventListener('keydown', (event) => {
-    if (
-      event.key === 'Escape' &&
-      mobileViewport.matches &&
-      isMenuOpen()
-    ) {
-      setMenuOpen(false);
-      menuButton.focus();
-      event.preventDefault();
+    if (event.key === 'Escape' && !isDesktopNav() && disclosure.open) {
+      closeMenu();
+
+      if (event.target === menuToggle || navigation.contains(event.target)) {
+        event.preventDefault();
+      }
     }
   });
 
   document.addEventListener('focusin', (event) => {
-    if (
-      mobileViewport.matches &&
-      isMenuOpen() &&
-      !header.contains(event.target)
-    ) {
-      setMenuOpen(false);
+    if (!isDesktopNav() && disclosure.open && !header.contains(event.target)) {
+      closeMenu();
     }
   });
 
   navigation.addEventListener('click', (event) => {
     const link = event.target.closest('a');
 
-    if (!link || !mobileViewport.matches || !isMenuOpen()) {
+    if (!link || isDesktopNav() || !disclosure.open) {
       return;
     }
 
-    if (
-      event.ctrlKey ||
-      event.metaKey ||
-      event.shiftKey ||
-      event.altKey
-    ) {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) {
       return;
     }
 
@@ -65,21 +54,31 @@ if (header && menuButton && navigation && menuLabel) {
       target.focus({ preventScroll: true });
     }
 
-    setMenuOpen(false);
+    closeMenu();
   });
 
-  mobileViewport.addEventListener('change', (event) => {
-    if (
-      event.matches &&
-      navigation.contains(document.activeElement)
-    ) {
-      menuButton.focus();
+  if (hasDesktopNav) {
+    function openDesktopNav() {
+      // Keep links rendered when the CSS switches back to the compact menu.
+      disclosure.open = true;
+
+      if (document.activeElement === menuToggle) {
+        firstNavLink.focus({ preventScroll: true });
+      }
     }
 
-    setMenuOpen(false);
-  });
+    if (desktopViewport.matches) {
+      openDesktopNav();
+    }
 
-  // Enable the collapsible menu only after initialization.
-  setMenuOpen(false);
-  header.classList.add('nav-ready');
+    disclosure.dataset.enhanced = '';
+
+    desktopViewport.addEventListener('change', (event) => {
+      if (event.matches) {
+        openDesktopNav();
+      } else {
+        closeMenu();
+      }
+    });
+  }
 }

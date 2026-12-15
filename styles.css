@@ -35,7 +35,7 @@ a {
   text-decoration:none
 }
 
-a:focus-visible,button:focus-visible {
+a:focus-visible,button:focus-visible,.menu-toggle:focus-visible {
   outline:3px solid #388d76;
   outline-offset:4px
 }
@@ -76,6 +76,7 @@ a:focus-visible,button:focus-visible {
 }
 
 .site-header {
+  --header-height:78px;
   position:sticky;
   top:0;
   z-index:10;
@@ -85,7 +86,7 @@ a:focus-visible,button:focus-visible {
 }
 
 .header-inner {
-  height:78px;
+  height:var(--header-height);
   display:flex;
   align-items:center;
   justify-content:space-between
@@ -115,12 +116,29 @@ a:focus-visible,button:focus-visible {
 }
 
 .main-nav {
+  position:absolute;
+  inset:100% 0 auto;
   display:flex;
-  align-items:center;
-  gap:30px;
-  font-size:14px;
+  flex-direction:column;
+  max-height:calc(100vh - var(--header-height));
+  max-height:calc(100dvh - var(--header-height));
+  overflow-y:auto;
+  padding:10px 20px 20px;
+  background:var(--paper);
+  border-bottom:1px solid var(--line);
+  font-size:16px;
   font-weight:600;
   color:#4f5c57
+}
+
+.main-nav:focus-visible {
+  outline:3px solid #388d76;
+  outline-offset:-3px
+}
+
+.main-nav > a:not(.nav-cta) {
+  padding:13px 0;
+  border-bottom:1px solid var(--line)
 }
 
 .main-nav>a:not(.nav-cta):hover,.text-link:hover {
@@ -128,7 +146,9 @@ a:focus-visible,button:focus-visible {
 }
 
 .nav-cta {
-  padding:10px 15px;
+  margin-top:12px;
+  padding:12px 14px;
+  text-align:center;
   border:1px solid #cfd7d1;
   border-radius:4px;
   color:var(--ink)
@@ -137,10 +157,6 @@ a:focus-visible,button:focus-visible {
 .nav-cta span {
   margin-left:7px;
   color:var(--green)
-}
-
-.menu-toggle {
-  display:none
 }
 
 .hero {
@@ -822,14 +838,106 @@ h1 span,.problems h2 span,.approach h2 span {
 }
 
 .menu-toggle {
+  display:grid;
+  place-items:center;
+  list-style:none;
+  cursor:pointer;
+  width:44px;
+  height:44px;
+  border:1px solid var(--line);
+  border-radius:4px;
+  background:transparent;
   color:var(--ink)
 }
 
-@media(max-width:900px) {
-  .main-nav {
-    gap:17px;
-    font-size:14px
+.menu-toggle::-webkit-details-marker {
+  display:none
+}
+
+.menu-icon,.menu-icon:before,.menu-icon:after {
+  position:relative;
+  display:block;
+  width:16px;
+  height:1px;
+  background:currentColor;
+  content:'';
+  transition:transform .2s
+}
+
+.menu-icon:before {
+  position:absolute;
+  top:-5px
+}
+
+.menu-icon:after {
+  position:absolute;
+  top:5px
+}
+
+.nav-disclosure[open] .menu-toggle .menu-icon {
+  background:transparent
+}
+
+.nav-disclosure[open] .menu-toggle .menu-icon:before {
+  top:0;
+  transform:rotate(45deg)
+}
+
+.nav-disclosure[open] .menu-toggle .menu-icon:after {
+  top:0;
+  transform:rotate(-45deg)
+}
+
+@supports selector(::details-content) {
+  @media (width > 900px) {
+    /* Keep a single list of links available on desktop, even without JS. */
+    .nav-disclosure:not([data-enhanced])::details-content {
+      content-visibility:visible
+    }
+
+    .menu-toggle {
+      display:none
+    }
+
+    /* Keep the focused control rendered until focus moves to a desktop link. */
+    .nav-disclosure[data-enhanced] > .menu-toggle:focus {
+      display:grid;
+      position:absolute;
+      inset-inline-end:20px
+    }
+
+    .main-nav {
+      position:static;
+      flex-direction:row;
+      align-items:center;
+      gap:30px;
+      max-height:none;
+      overflow:visible;
+      padding:0;
+      background:transparent;
+      border:0;
+      font-size:14px
+    }
+
+    .main-nav > a:not(.nav-cta) {
+      padding:0;
+      border:0
+    }
+
+    .nav-cta {
+      margin:0;
+      padding:10px 15px
+    }
   }
+
+  @media (900px < width <= 1100px) {
+    .main-nav {
+      gap:18px
+    }
+  }
+}
+
+@media(max-width:900px) {
   .hero-grid {
     gap:20px
   }
@@ -861,72 +969,8 @@ h1 span,.problems h2 span,.approach h2 span {
   .section {
     padding:96px 0
   }
-  .header-inner {
-    height:68px
-  }
-  .menu-toggle {
-    display:grid;
-    place-items:center;
-    width:42px;
-    height:42px;
-    border:1px solid var(--line);
-    border-radius:4px;
-    background:transparent
-  }
-  .menu-icon,.menu-icon:before,.menu-icon:after {
-    position:relative;
-    display:block;
-    width:16px;
-    height:1px;
-    background:currentColor;
-    content:'';
-    transition:transform .2s
-  }
-  .menu-icon:before {
-    position:absolute;
-    top:-5px
-  }
-  .menu-icon:after {
-    position:absolute;
-    top:5px
-  }
-  .menu-toggle[aria-expanded=true] .menu-icon {
-    background:transparent
-  }
-  .menu-toggle[aria-expanded=true] .menu-icon:before {
-    top:0;
-    transform:rotate(45deg)
-  }
-  .menu-toggle[aria-expanded=true] .menu-icon:after {
-    top:0;
-    transform:rotate(-45deg)
-  }
-  .main-nav {
-    position:absolute;
-    top:68px;
-    left:0;
-    right:0;
-    display:none;
-    align-items:stretch;
-    gap:0;
-    padding:10px 20px 20px;
-    background:var(--paper);
-    border-bottom:1px solid var(--line);
-    font-size:14px
-  }
-  .main-nav.is-open {
-    display:flex;
-    flex-direction:column
-  }
-  .main-nav>a {
-    padding:13px 0;
-    border-bottom:1px solid var(--line)
-  }
-  .main-nav .nav-cta {
-    margin-top:12px;
-    padding:12px 14px;
-    text-align:center;
-    border:1px solid #cfd7d1
+  .site-header {
+    --header-height:68px
   }
   .hero {
     padding-top:50px;
@@ -1155,50 +1199,6 @@ h1 span,.problems h2 span,.approach h2 span {
     padding: 48px 0 24px;
   }
 
-  .header-inner {
-    height: 68px;
-  }
-
-  .menu-toggle {
-    width: 44px;
-    height: 44px;
-  }
-
-  .main-nav {
-    font-size: 16px;
-  }
-
-  .nav-ready .main-nav {
-    max-height: calc(100vh - 68px);
-    max-height: calc(100dvh - 68px);
-    overflow-y: auto;
-  }
-
-  /* Menu remains available if JavaScript is unavailable. */
-
-  .site-header:not(.nav-ready) {
-    position: static;
-  }
-
-  .site-header:not(.nav-ready) .header-inner {
-    height: auto;
-    flex-wrap: wrap;
-    padding-block: 16px;
-  }
-
-  .site-header:not(.nav-ready) .menu-toggle {
-    display: none;
-  }
-
-  .site-header:not(.nav-ready) .main-nav {
-    position: static;
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-    padding: 12px 0 0;
-    border-bottom: 0;
-  }
-
   .hero-lead {
     font-size: 16px;
   }
@@ -1377,12 +1377,6 @@ h1 span,.problems h2 span,.approach h2 span {
 .approach-copy {
   min-width: 0;
   overflow-wrap: anywhere;
-}
-
-@media (min-width: 901px) and (max-width: 1100px) {
-  .main-nav {
-    gap: 18px;
-  }
 }
 
 /* WWW-004C: developed solutions */
