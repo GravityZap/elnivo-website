@@ -25,7 +25,15 @@ Status: w realizacji.
 - [x] WWW-004A: Integracja i walidacja publikacji (e4eeabf).
 - [x] WWW-004B: Komunikacja biznesowa i przykłady zastosowań
   — implementacja, review i akceptacja lokalna.
-- [ ] WWW-004B: Integracja i walidacja publikacji.
+- [x] WWW-004B: Integracja i walidacja publikacji (4013df1).
+- [x] WWW-004C: Prezentacja rozwijanych rozwiązań
+  — pierwotna implementacja, review i akceptacja lokalna (7/7).
+- [x] WWW-004C-FIX01 v2: Korzyści biznesowe i docelowy model działania
+  — korekta, review i ponowna akceptacja zmienionej sekcji (6/6).
+- [x] WWW-004C-FIX02: Korekta redakcyjna sekcji „Rozwiązania autorskie”
+  — implementacja, review i kontrola lokalna (2/2).
+- [ ] WWW-004C: Integracja i walidacja publikacji.
+- [ ] WWW-004D: Wiarygodność marki.
 - [ ] Podstawowa walidacja techniczna.
 - [ ] Weryfikacja SEO i Open Graph.
 

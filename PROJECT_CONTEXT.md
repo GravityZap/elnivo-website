@@ -89,6 +89,12 @@ GitHub Pages: built; HTML, CSS i JavaScript
 zgodne bajtowo z commitem (SHA-256).
 Właściciel potwierdził testy lokalne.
 
+WWW-004B zakończono 2026-12-15.
+Commit: 4013df182158504b6874eb4e6f05dd8965e621be.
+Właściciel potwierdził sześć kontroli lokalnych.
+Walidacja produkcyjna o 10:13:45 CET: GitHub Pages built,
+HTTPS i zgodność bajtowa HTML, CSS i JavaScript z commitem PASS.
+
 Weryfikacja własności domeny na poziomie
 konta GitHub nie została jeszcze potwierdzona.
 
@@ -105,27 +111,38 @@ konta GitHub nie została jeszcze potwierdzona.
 
 ## 7. Aktualne zadanie
 
-WWW-004B:
-Komunikacja biznesowa i przykłady zastosowań.
+WWW-004C:
+Prezentacja rozwijanych rozwiązań — ELNIVO Business Inbox.
 
-Status: implementacja lokalna i review statyczne zakończone.
-Właściciel potwierdził sześć kontroli lokalnych.
-Integracja wymaga jawnej autoryzacji;
-publikacja i walidacja produkcyjna pozostają otwarte.
+Status: pierwotna implementacja i review zakończone; właściciel
+potwierdził siedem kontroli lokalnych (7/7 PASS) 2026-12-15.
+WWW-004C-FIX01 v2: korekta komunikacji korzyści i docelowego
+modelu (wiadomość, automatyzacja, AI i decyzja człowieka)
+zakończona; niezależne review statyczne PASS.
+Właściciel potwierdził ponowną akceptację zmienionej sekcji
+(6/6 PASS) 2026-12-15.
+WWW-004C-FIX02: korekta redakcyjna nagłówka sekcji
+„Rozwiązania autorskie”, podtytułu i wprowadzenia zakończona;
+niezależne review statyczne PASS. Właściciel potwierdził
+kontrolę lokalną na desktopie i mobile (2/2 PASS) 2026-12-15.
+Integracja wymaga jawnej autoryzacji; publikacja i walidacja
+produkcyjna pozostają otwarte.
 
 Zakres:
-- komunikowanie wartości i problemów klientów;
-- przykłady automatyzacji komunikacji, dokumentów i integracji;
-- planowany model współpracy i opcjonalne utrzymanie;
-- hierarchia informacji i nawigacja;
-- zachowanie przedkomercyjnego statusu marki.
+- jedna sekcja produktowa po możliwościach automatyzacji;
+- odnośnik Rozwiązania i docelowy model procesu;
+- zachowanie identyfikacji wizualnej i przedkomercyjnego statusu;
+- brak nowej infrastruktury, zależności i publicznego demo.
+
+Opis oparto na wizji produktu i dostępnych raportach rozwoju
+Business Inbox z 2026-12-14. Potwierdzony fundament lokalny;
+integracja poczty i pełny scenariusz zapytania ofertowego
+pozostają w rozwoju. Nie deklarować dostępności komercyjnej.
+Dokumenty kierunkowe nie są dowodem implementacji funkcji.
 
 ## 8. Następne zadanie
 
-Po walidacji WWW-004B:
-
-WWW-004C: prezentacja rozwijanych rozwiązań
-na podstawie rzeczywistego stanu Business Inbox.
+Po walidacji WWW-004C:
 WWW-004D: wiarygodność marki.
 
 Zakres kolejnych zmian wymaga akceptacji.
