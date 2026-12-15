@@ -1,0 +1,7 @@
+exclude:
+  - AGENTS.md
+  - PROJECT_CONTEXT.md
+  - ROADMAP.md
+  - README.md
+  - SOFTWARE_DEVELOPMENT_WORKFLOW.md
+  - SESSION_HANDOVER.md
