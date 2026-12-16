@@ -941,8 +941,14 @@ h1 {
   }
 
   @media (900px < width <= 1100px) {
+    .header-inner {
+      gap:16px
+    }
+
     .main-nav {
-      gap:18px
+      gap:12px;
+      font-size:13px;
+      white-space:nowrap
     }
   }
 }
@@ -1403,25 +1409,58 @@ h1 {
   border-bottom: 1px solid var(--line);
 }
 
-.tools-grid .service-card {
+.compact-cards .service-card {
   min-height: 0;
   padding: clamp(20px, 3vw, 28px);
   transition: none;
 }
 
-.tools-grid .service-card:hover {
+.compact-cards .service-card:hover {
   transform: none;
   border-color: #e4e9e4;
 }
 
-.tools-grid .service-card p {
+.compact-cards .service-card p {
   max-width: none;
   margin-bottom: 0;
 }
 
+.compact-cards .example-list {
+  margin-top: 16px;
+}
+
 .tools-summary {
   margin: 24px 0 0;
+}
+
+.tools-summary strong {
   font-weight: 650;
+}
+
+/* WWW-007: multi-paragraph introductions and compact Workspace cards */
+#google-workspace .section-heading,
+.experience-section .section-heading {
+  align-items: flex-start;
+}
+
+.section-intro > p:last-child {
+  margin-bottom: 0;
+}
+
+.experience-section .section-intro {
+  max-width: 520px;
+}
+
+#dzialalnosc .product-notice p,
+#google-workspace .product-notice p {
+  margin-bottom: 0;
+  color: var(--muted);
+}
+
+@media (680px < width <= 900px) {
+  .workspace-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (width > 900px) {
@@ -1824,5 +1863,71 @@ h1 {
 
   .engineering-grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* WWW-007-FIX01: neutral tool and ecosystem icons */
+.tool-catalog-title {
+  margin: 24px 0 12px;
+  font-size: 16px;
+  font-weight: 650;
+}
+
+.tool-catalog {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tool-catalog > li {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.tool-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 9px;
+  background: var(--mint);
+  color: var(--green);
+}
+
+.tool-icon svg {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+
+.tools-grid .tool-icon {
+  width: 52px;
+  height: 52px;
+  margin-bottom: 12px;
+}
+
+.tools-grid .tool-icon svg {
+  width: 30px;
+  height: 30px;
+}
+
+@media (width >= 681px) {
+  .tool-catalog {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+@media (width >= 1024px) {
+  .tool-catalog {
+    grid-template-columns: repeat(9, minmax(0, 1fr));
   }
 }
